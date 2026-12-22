@@ -18,3 +18,8 @@
 /public/assets/
 /assets/vendor/
 ###< symfony/asset-mapper ###
+
+# Secrets locaux : partir de .env.dist et des .env.*.example
+/.env
+/.env.dev
+/.env.test
